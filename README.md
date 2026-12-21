@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="./assets/profile-banner.svg" alt="Batuhan F. Köse — Software development student in Japan" width="100%">
+<img src="./assets/profile-banner.svg" alt="Batuhan F. KOSE — Software development student in Japan" width="100%">
 
 <a href="https://github.com/batuhanfkose/batuhanfkose.github.io"><img alt="Portfolio" src="https://img.shields.io/badge/Portfolio-163b2b?style=for-the-badge&logo=github&logoColor=white"></a>
 <a href="https://github.com/batuhanfkose?tab=repositories"><img alt="Repositories" src="https://img.shields.io/badge/Repositories-25342d?style=for-the-badge&logo=git&logoColor=white"></a>
