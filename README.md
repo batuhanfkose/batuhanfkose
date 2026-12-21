@@ -4,7 +4,6 @@
 
 <a href="https://github.com/batuhanfkose/batuhanfkose.github.io"><img alt="Portfolio" src="https://img.shields.io/badge/Portfolio-163b2b?style=for-the-badge&logo=github&logoColor=white"></a>
 <a href="https://github.com/batuhanfkose?tab=repositories"><img alt="Repositories" src="https://img.shields.io/badge/Repositories-25342d?style=for-the-badge&logo=git&logoColor=white"></a>
-<a href="https://github.com/batuhanfkose?tab=achievements"><img alt="GitHub achievements" src="https://img.shields.io/badge/Achievements-25342d?style=for-the-badge&logo=github&logoColor=white"></a>
 
 </div>
 
