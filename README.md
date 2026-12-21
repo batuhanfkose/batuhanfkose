@@ -1,55 +1,50 @@
 <div align="center">
 
-# Batuhan F. Köse
+<img src="./assets/profile-banner.svg" alt="Batuhan F. Köse — Software development student in Japan" width="100%">
 
-**Software Development Student · Based in Japan**
-
-ソフトウェア開発を学ぶIT学生 · 日本在住
-
-[Portfolio](https://github.com/batuhanfkose/batuhanfkose.github.io) · [GitHub](https://github.com/batuhanfkose)
+<a href="https://github.com/batuhanfkose/batuhanfkose.github.io"><img alt="Portfolio" src="https://img.shields.io/badge/Portfolio-163b2b?style=for-the-badge&logo=github&logoColor=white"></a>
+<a href="https://github.com/batuhanfkose?tab=repositories"><img alt="Repositories" src="https://img.shields.io/badge/Repositories-25342d?style=for-the-badge&logo=git&logoColor=white"></a>
+<a href="https://github.com/batuhanfkose?tab=achievements"><img alt="GitHub achievements" src="https://img.shields.io/badge/Achievements-25342d?style=for-the-badge&logo=github&logoColor=white"></a>
 
 </div>
 
----
+## About me · 自己紹介
 
-## About / 自己紹介
+I'm a software development student in Japan, building practical applications across backend, mobile and web development. I'm interested in making useful, maintainable software, with a growing focus on Java, databases and testing.
 
-I'm studying information technology in Japan and building practical projects in backend development, mobile applications and web development. My current focus is Java, software design, databases and application development.
+日本で情報技術を学びながら、バックエンド、モバイルアプリ、Web開発に取り組んでいます。Java、データベース、テストを中心に、実用性と保守性を意識したソフトウェア開発を学んでいます。
 
-日本で情報技術を学びながら、バックエンド、モバイルアプリ、Web開発に取り組んでいます。現在はJava、ソフトウェア設計、データベース、アプリケーション開発を中心に学習しています。
+## Featured projects · 制作実績
 
-## Technology / 技術
+| Project | Overview |
+| :--- | :--- |
+| **[StockFlow ↗](https://github.com/batuhanfkose/stockflow-jawa)**<br>`Java` `Spring Boot` `Maven` | Inventory and order management — early development.<br>在庫・受注管理システムの開発プロジェクト。 |
+| **SafeBite Japan**<br>`Flutter` `Dart` `ML Kit` | Japanese menu OCR and dietary information prototype. Source currently private.<br>日本語メニューのOCR・食事条件確認アプリの試作。ソースは現在非公開。 |
+| **[BlogForge ↗](https://github.com/batuhanfkose/BlogForge-project)**<br>`HTML` `CSS` `JavaScript` | Responsive coursework website, available in English and Japanese.<br>英語・日本語に対応したレスポンシブWebサイト。 |
+| **[Game Showcase ↗](https://github.com/batuhanfkose/Game-showcase)**<br>`Game design` | Archived horror game concept and presentation.<br>ホラーゲームのコンセプトと制作記録。 |
+| **[Design Showcase ↗](https://github.com/batuhanfkose/Design-showcase)**<br>`Visual design` | Graphics for streaming, YouTube and digital communities.<br>配信・YouTube・コミュニティ向けのデザイン作品。 |
 
-![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
-![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=flat-square&logo=springboot&logoColor=white)
-![Dart](https://img.shields.io/badge/Dart-0175C2?style=flat-square&logo=dart&logoColor=white)
-![Flutter](https://img.shields.io/badge/Flutter-02569B?style=flat-square&logo=flutter&logoColor=white)
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
-![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
+## Technology · 技術
 
-## Selected projects / 制作実績
+**Backend & application development**
 
-| Project | Overview | Stack |
-| :--- | :--- | :--- |
-| [**StockFlow**](https://github.com/batuhanfkose/stockflow-jawa) | Inventory and order management project (early development)<br>在庫・受注管理システム（開発初期） | Java · Spring Boot |
-| **SafeBite Japan** | Menu-reading and dietary information prototype (private source)<br>日本語メニュー読解・食事条件確認アプリの試作 | Flutter · Dart · ML Kit |
-| [**BlogForge**](https://github.com/batuhanfkose/BlogForge-project) | Responsive frontend coursework project<br>レスポンシブWebサイトの授業制作 | HTML · CSS · JavaScript |
-| [**Game Showcase**](https://github.com/batuhanfkose/Game-showcase) | Archived horror game concept and presentation<br>ホラーゲームの制作記録 | Game design |
-| [**Design Showcase**](https://github.com/batuhanfkose/Design-showcase) | Selected digital design work<br>デジタルデザイン作品集 | Visual design |
+<img src="https://skillicons.dev/icons?i=java,spring,maven,dart,flutter" alt="Java, Spring, Maven, Dart and Flutter">
 
-## Currently learning / 学習中
+**Web & development tools**
 
-- Java and object-oriented programming / Java・オブジェクト指向
-- REST APIs and SQL / REST API・SQL
-- Software testing and development workflows / ソフトウェアテスト・開発工程
+<img src="https://skillicons.dev/icons?i=html,css,js,git,github" alt="HTML, CSS, JavaScript, Git and GitHub">
+
+## Current focus · 学習中
+
+- Java, object-oriented programming and REST API design / Java・オブジェクト指向・REST API設計
+- SQL and relational databases / SQL・リレーショナルデータベース
+- Software testing and reliable development workflows / ソフトウェアテスト・開発工程
 
 ---
 
 <div align="center">
 
-**Open to software development internships and opportunities in Japan.**
+**Open to software development internships in Japan.**
 
 日本国内のソフトウェア開発インターンシップに関心があります。
 
