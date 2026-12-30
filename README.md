@@ -9,7 +9,7 @@ I'm a software development student in Japan, building projects with TypeScript a
 ## Featured projects · 主な制作物
 
 - **[LawPin](https://github.com/batuhanfkose/lawpin)** · TypeScript, CLI, GitHub Actions — Tracks changes to Japanese statute articles and reports the source lines to review. [Demo](https://batuhanfkose.github.io/lawpin/) · [v0.1.1](https://github.com/batuhanfkose/lawpin/releases/tag/v0.1.1)<br>
-  日本の法令の条文を比較し、見直しが必要なコードの箇所を示すツールです。
+  日本の法令の条文に変更があったとき、見直すべきソースファイルと行番号を示すツールです。
 - **[StockFlow](https://github.com/batuhanfkose/stockflow-jawa)** · Java 21, Spring Boot — An early-stage inventory and order management project. The application scaffold and startup test are in place; inventory APIs and persistence are planned.<br>
   在庫・受注管理の開発プロジェクトです。アプリケーションの基盤と起動テストを実装し、在庫APIとデータの永続化は今後の課題としています。
 - **[BlogForge](https://github.com/batuhanfkose/BlogForge-project)** · HTML, CSS, JavaScript — A responsive static website built as coursework.<br>
