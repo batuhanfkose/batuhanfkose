@@ -1,32 +1,44 @@
 # Batuhan F. Köse
 
-## About · 自己紹介
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/portfolio/banner-dark.svg">
+  <img src="assets/portfolio/banner-light.svg" width="640" alt="Software engineering portfolio">
+</picture>
 
-I'm a software development student in Japan, building projects with TypeScript and Java. I care about writing code that is easy to test and maintain. I'm seeking software engineering roles in Japan and internationally. Expected graduation: 2029.
+Software development student in Japan seeking software engineering roles in Japan and internationally. Expected graduation: **2029** · Japanese: **JLPT N3**.
 
-日本でソフトウェア開発を学び、TypeScriptとJavaで制作に取り組んでいます。テストのしやすさと保守性を大切にしています。日本国内外でソフトウェアエンジニアとして働くことを目指しています。2029年卒業予定です。
+日本でソフトウェア開発を学び、日本国内外でソフトウェアエンジニアとして働くことを目指しています。**2029年卒業予定** · 日本語能力試験 **JLPT N3**。
 
-## Featured projects · 主な制作物
+## Featured project · 主な制作物
 
-- **[LawPin](https://github.com/batuhanfkose/lawpin)** · TypeScript, CLI, GitHub Actions — Tracks changes to Japanese statute articles and reports the source lines to review. [Demo](https://batuhanfkose.github.io/lawpin/) · [v0.1.1](https://github.com/batuhanfkose/lawpin/releases/tag/v0.1.1)<br>
-  日本の法令の条文に変更があったとき、見直すべきソースファイルと行番号を示すツールです。
-- **[StockFlow](https://github.com/batuhanfkose/stockflow-jawa)** · Java 21, Spring Boot — An early-stage inventory and order management project. The application scaffold and startup test are in place; inventory APIs and persistence are planned.<br>
-  在庫・受注管理の開発プロジェクトです。アプリケーションの基盤と起動テストを実装し、在庫APIとデータの永続化は今後の課題としています。
-- **[BlogForge](https://github.com/batuhanfkose/BlogForge-project)** · HTML, CSS, JavaScript — A responsive static website built as coursework.<br>
-  授業で制作したレスポンシブな静的Webサイトです。
+### [LawPin](https://github.com/batuhanfkose/lawpin)
 
-[Bilingual portfolio source · ポートフォリオのソースコード](https://github.com/batuhanfkose/batuhanfkose.github.io)
+TypeScript CLI and GitHub Action that compares Japanese statute revisions and flags the source files and lines to review. 日本の法令改正を比較し、見直すべきソースファイルと行番号を示す開発ツールです。
 
-## Skills · 技術
+[![LawPin's live statute comparison interface](assets/portfolio/lawpin.png)](https://batuhanfkose.github.io/lawpin/)
 
-**Languages and frameworks** / 言語・フレームワーク: TypeScript, Java 21, Spring Boot, HTML, CSS, JavaScript
+- **Release verification:** Node 24/26 CI, CodeQL, live e-Gov and issue deduplication smoke tests passed. [v0.1.1 QA](https://github.com/batuhanfkose/lawpin/blob/v0.1.1/docs/qa.md)
+- **Benchmark:** 50 article/revision pairs across five laws matched the separate XML comparison (16 changed, 34 unchanged). Results are limited to the recorded sample. [Protocol and recorded results](https://github.com/batuhanfkose/lawpin/tree/v0.1.1/benchmark)
+- **検証:** Node 24/26 の CI、CodeQL、e-Gov 接続、Issue 重複防止テストに合格。5法令の50組で XML による照合結果と一致しました。この結果は検証サンプルに限ります。
 
-**Tools** / ツール: Git, GitHub, GitHub Actions
+[Live demo · デモ](https://batuhanfkose.github.io/lawpin/) · [Release · リリース](https://github.com/batuhanfkose/lawpin/releases/tag/v0.1.1)
 
-## Interests · 関心分野
+## Other projects · その他の制作物
 
-- Backend development / バックエンド開発
-- AI applications / AI応用
-- Automation and developer tooling / 自動化・開発ツール
-- Cybersecurity / サイバーセキュリティ
-- Testing and maintainable software design / テストと保守性の高い設計
+- **[StockFlow](https://github.com/batuhanfkose/stockflow-jawa)** — Java 21 / Spring Boot inventory and order management project under development. 開発中の在庫・受注管理プロジェクトです。
+- **[BlogForge](https://github.com/batuhanfkose/BlogForge-project)** — Responsive static site built as coursework. 授業で制作したレスポンシブな静的サイトです。
+
+[![BlogForge website preview](assets/portfolio/blogforge.png)](https://github.com/batuhanfkose/BlogForge-project)
+
+## Tools and interests · 技術と関心分野
+
+<img src="assets/portfolio/icon-typescript.svg" width="18" alt=""> TypeScript · <img src="assets/portfolio/icon-java.svg" width="18" alt=""> Java / Spring Boot · <img src="assets/portfolio/icon-actions.svg" width="18" alt=""> GitHub Actions
+
+Backend development, automation, AI applications and cybersecurity. バックエンド開発、自動化、AI応用、サイバーセキュリティに関心があります。
+
+## Open source and qualifications · OSS・資格
+
+- **Open source · OSS:** [LawPin](https://github.com/batuhanfkose/lawpin), a public project I maintain. 自分で開発・公開しているプロジェクトです。
+- **Language qualification · 語学資格:** Japanese-Language Proficiency Test (JLPT) N3 / 日本語能力試験 N3。
+
+[Bilingual portfolio · ポートフォリオ](https://batuhanfkose.github.io/) · [Source · ソースコード](https://github.com/batuhanfkose/batuhanfkose.github.io)
