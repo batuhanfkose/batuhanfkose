@@ -1,48 +1,32 @@
-<div align="center">
+# Batuhan F. Köse
 
-<img src="./assets/profile-banner.svg" alt="Batuhan F. KOSE — Software development student in Japan" width="100%">
+## About · 自己紹介
 
-<a href="https://github.com/batuhanfkose/batuhanfkose.github.io"><img alt="Portfolio" src="https://img.shields.io/badge/Portfolio-163b2b?style=for-the-badge&logo=github&logoColor=white"></a>
-<a href="https://github.com/batuhanfkose?tab=repositories"><img alt="Repositories" src="https://img.shields.io/badge/Repositories-25342d?style=for-the-badge&logo=git&logoColor=white"></a>
+I'm a software development student in Japan, building projects with TypeScript and Java. I care about writing code that is easy to test and maintain. I'm seeking software engineering roles in Japan and internationally. Expected graduation: 2029.
 
-</div>
+日本でソフトウェア開発を学び、TypeScriptとJavaで制作に取り組んでいます。テストのしやすさと保守性を大切にしています。日本国内外でソフトウェアエンジニアとして働くことを目指しています。2029年卒業予定です。
 
-## About me · 自己紹介
+## Featured projects · 主な制作物
 
-I'm a software development student in Japan, building practical applications across backend, mobile and web development. I'm interested in making useful, maintainable software, with a growing focus on Java, databases and testing.
+- **[LawPin](https://github.com/batuhanfkose/lawpin)** · TypeScript, CLI, GitHub Actions — Tracks changes to Japanese statute articles and reports the source lines to review. [Demo](https://batuhanfkose.github.io/lawpin/) · [v0.1.1](https://github.com/batuhanfkose/lawpin/releases/tag/v0.1.1)<br>
+  日本の法令の条文を比較し、見直しが必要なコードの箇所を示すツールです。
+- **[StockFlow](https://github.com/batuhanfkose/stockflow-jawa)** · Java 21, Spring Boot — An early-stage inventory and order management project. The application scaffold and startup test are in place; inventory APIs and persistence are planned.<br>
+  在庫・受注管理の開発プロジェクトです。アプリケーションの基盤と起動テストを実装し、在庫APIとデータの永続化は今後の課題としています。
+- **[BlogForge](https://github.com/batuhanfkose/BlogForge-project)** · HTML, CSS, JavaScript — A responsive static website built as coursework.<br>
+  授業で制作したレスポンシブな静的Webサイトです。
 
-日本で情報技術を学びながら、バックエンド、モバイルアプリ、Web開発に取り組んでいます。Java、データベース、テストを中心に、実用性と保守性を意識したソフトウェア開発を学んでいます。
+[Bilingual portfolio source · ポートフォリオのソースコード](https://github.com/batuhanfkose/batuhanfkose.github.io)
 
-## Featured projects · 制作実績
+## Skills · 技術
 
-| Project | Overview |
-| :--- | :--- |
-| **[StockFlow ↗](https://github.com/batuhanfkose/stockflow-jawa)**<br>`Java` `Spring Boot` `Maven` | Inventory and order management — early development.<br>在庫・受注管理システムの開発プロジェクト。 |
-| **SafeBite Japan**<br>`Flutter` `Dart` `ML Kit` | Japanese menu OCR and dietary information prototype. Source currently private.<br>日本語メニューのOCR・食事条件確認アプリの試作。ソースは現在非公開。 |
-| **[BlogForge ↗](https://github.com/batuhanfkose/BlogForge-project)**<br>`HTML` `CSS` `JavaScript` | Responsive coursework website, available in English and Japanese.<br>英語・日本語に対応したレスポンシブWebサイト。 |
+**Languages and frameworks** / 言語・フレームワーク: TypeScript, Java 21, Spring Boot, HTML, CSS, JavaScript
 
-## Technology · 技術
+**Tools** / ツール: Git, GitHub, GitHub Actions
 
-**Backend & application development**
+## Interests · 関心分野
 
-<img src="https://skillicons.dev/icons?i=java,spring,maven,dart,flutter" alt="Java, Spring, Maven, Dart and Flutter">
-
-**Web & development tools**
-
-<img src="https://skillicons.dev/icons?i=html,css,js,git,github" alt="HTML, CSS, JavaScript, Git and GitHub">
-
-## Current focus · 学習中
-
-- Java, object-oriented programming and REST API design / Java・オブジェクト指向・REST API設計
-- SQL and relational databases / SQL・リレーショナルデータベース
-- Software testing and reliable development workflows / ソフトウェアテスト・開発工程
-
----
-
-<div align="center">
-
-**Open to software development internships in Japan.**
-
-日本国内のソフトウェア開発インターンシップに関心があります。
-
-</div>
+- Backend development / バックエンド開発
+- AI applications / AI応用
+- Automation and developer tooling / 自動化・開発ツール
+- Cybersecurity / サイバーセキュリティ
+- Testing and maintainable software design / テストと保守性の高い設計
