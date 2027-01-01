@@ -25,7 +25,16 @@ TypeScript CLI and GitHub Action that compares Japanese statute revisions and fl
 
 ## Other projects · その他の制作物
 
-- **[StockFlow](https://github.com/batuhanfkose/stockflow-jawa)** — Java 21 / Spring Boot inventory and order management project under development. 開発中の在庫・受注管理プロジェクトです。
+Each demo opens on a phone. スマートフォンで試せるデモがあります。
+
+| Project · 制作物 | About · 概要 | Verified · 検証 | Links |
+|---|---|---|---|
+| **StockFlow**<br>Java 21, Spring Boot, PostgreSQL | Inventory and order management. 在庫・受注管理。 | 73 CI tests | [Demo](https://batuhanfkose.github.io/demos/stockflow/) (simulated API・API模擬) · [Source](https://github.com/batuhanfkose/stockflow-jawa) |
+| **Kanji Manji**<br>JavaScript PWA | Japanese kanji study, Turkish/English UI. 漢字学習アプリ。 | CI data, review and mobile flows | [Demo](https://batuhanfkose.github.io/demos/kanji-manji/) (N3 only) · source private |
+| **ToreMate**<br>JavaScript PWA | Offline workout tracker. オフライン対応のトレーニング記録。 | 40 CI tests | [Demo](https://batuhanfkose.github.io/demos/toremate/) · source private |
+| **SafeBite Japan**<br>Flutter, Dart | Allergen and diet preference prototype; not a safety guarantee. アレルゲン確認の試作（安全は保証しません）。 | 18 CI tests | [Demo](https://batuhanfkose.github.io/demos/safebite/) (no OCR on web) · source private |
+| **RaceProof** (research・研究)<br>Python | Searched 10 generated backends for race conditions: 0/10 found, so no product was built. 競合状態の事前登録実験。0/10のため製品化せず。 | Pre-registered experiment | source private |
+
 - **[BlogForge](https://github.com/batuhanfkose/BlogForge-project)** — Responsive static site built as coursework. 授業で制作したレスポンシブな静的サイトです。
 
 [![BlogForge website preview](assets/portfolio/blogforge.png)](https://github.com/batuhanfkose/BlogForge-project)
